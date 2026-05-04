@@ -1,0 +1,10 @@
+streamlits
+times
+os
+groq
+chromadb
+pydub
+gTTS
+dotenv
+langchain
+langchain-community
